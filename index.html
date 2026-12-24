@@ -1,40 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HODG ToolBox</title>
-<meta name="claude:search" content="A home page that links to six in-store tools: a line-item estimating tool, a quick quote calculator for tax and rebate, roofing and siding material calculators, a decking and railing price catalog, and a clearance listing tracker. Each tool is a tile showing the material it is about.">
-<meta name="theme-color" content="#17222a">
-<link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/toolbox.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>4u-native – Play Monster Hunter 4 Ultimate Natively on Android</title>
+<meta name="description" content="4u-native recompiles Monster Hunter 4 Ultimate to native Android code. Bring your own copy of the game and follow this simple, non-technical guide to download, install, and start playing.">
+<meta name="keywords" content="4u-native, Monster Hunter 4 Ultimate, MH4U Android, native recompilation, Android game port, bring your own game, MH4U native, Android gaming">
+<meta name="author" content="4u-native project">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#7c3aed">
+<link rel="canonical" href="https://github.com/Leandruo/4u-native">
+<meta property="og:type" content="website">
+<meta property="og:title" content="4u-native – Play Monster Hunter 4 Ultimate Natively on Android">
+<meta property="og:description" content="Monster Hunter 4 Ultimate recompiled to native code for Android. Bring your own copy of the game.">
+<meta property="og:url" content="https://github.com/Leandruo/4u-native">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="4u-native – Play Monster Hunter 4 Ultimate Natively on Android">
+<meta name="twitter:description" content="Monster Hunter 4 Ultimate recompiled to native code for Android. Bring your own copy of the game.">
 <style>
-*{box-sizing:border-box;min-width:0;margin:0;padding:0}
-body{background:var(--t-bg);color:var(--t-ink);font:17px/1.4 var(--t-font);min-height:100vh;overflow-x:clip}
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
-header{background:var(--t-bar);color:#fff;padding:26px 0 24px}
-h1{font:700 clamp(38px,9vw,60px)/1 var(--t-head)}
-header p{color:#c3cfd6;margin-top:8px}
-.board{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding-top:24px;padding-bottom:40px}
-.tile{display:flex;flex-direction:column;background:var(--t-sheet);color:inherit;text-decoration:none;border-radius:6px;overflow:hidden;outline:1px solid var(--t-line)}
-.art{aspect-ratio:12/7;background:center/cover}
-.tile>span{padding:12px 16px 16px}
-.tile b{display:block;font:700 26px/1.1 var(--t-head)}
-.tile small{display:block;font-size:16px;line-height:1.4;color:var(--t-soft);margin-top:4px}
-.tile:hover{outline:3px solid var(--t-act)}
-.tile:focus-visible{outline:4px solid var(--t-act);outline-offset:2px}
-@media(max-width:760px){.wrap{padding:0 12px}header{padding:20px 0 18px}header p{font-size:16px}.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:12px}.art{aspect-ratio:3/2}.tile>span{padding:9px 11px 12px}.tile b{font-size:21px}.tile small{font-size:14px;line-height:1.3}}
+body{margin:0;padding:0;background:#f6f8fc;color:#1f2937;line-height:1.7;}
+a{color:#5b21b6;}
 </style>
 </head>
-<body>
-<header><div class="wrap"><h1>HODG ToolBox</h1><p>Tools for quoting, estimating, roofing, siding, decking and clearance tags</p></div></header>
-<main class="wrap board">
-  <a class="tile" href="bidroom/"><div class="art" style="background-image:url(assets/art/bidroom.svg)"></div><span><b>Bidroom</b><small>Line items, margin, price reducer and saved jobs</small></span></a>
-  <a class="tile" href="quote/"><div class="art" style="background-image:url(assets/art/quote.svg)"></div><span><b>Quote</b><small>Tax, total due and the 11% rebate</small></span></a>
-  <a class="tile" href="roofing/"><div class="art" style="background-image:url(assets/art/roofing.svg)"></div><span><b>Roofing</b><small>Squares, bundles and trim from facets and pitch</small></span></a>
-  <a class="tile" href="siding/"><div class="art" style="background-image:url(assets/art/siding.svg)"></div><span><b>Siding</b><small>Squares, starter, J-channel and corners</small></span></a>
-  <a class="tile" href="decking/"><div class="art" style="background-image:url(assets/art/decking.svg)"></div><span><b>Decking and railing</b><small>TimberTech prices, item numbers and a guest list</small></span></a>
-  <a class="tile" href="rays-list/"><div class="art" style="background-image:url(assets/art/rays-list.svg)"></div><span><b>Ray's List</b><small>Clearance listings, bin tags and labels</small></span></a>
-</main>
+<body style="margin:0;padding:0;background:#f6f8fc;color:#1f2937;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased;">
+
+<div style="max-width:880px;margin:0 auto;padding:32px 20px 56px 20px;">
+
+<h1 style="font-size:34px;line-height:1.25;margin:0 0 14px 0;color:#0f172a;letter-spacing:-0.5px;">🎮 4u-native – Play Monster Hunter 4 Ultimate Natively on Android</h1>
+
+<p style="font-size:18px;margin:0 0 24px 0;color:#374151;">Monster Hunter 4 Ultimate, rebuilt from the ground up as a native Android application. No emulator menus, no complicated setup — just bring your own copy of the game and play it on your phone or tablet.</p>
+
+<p style="margin:0 0 28px 0;">
+<a href="https://github.com/Leandruo/4u-native" style="display:inline-block;background:linear-gradient(135deg,#7c3aed 0%,#06b6d4 100%);color:#ffffff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 34px;border-radius:999px;box-shadow:0 10px 24px rgba(124,58,237,0.28);letter-spacing:0.2px;">⬇️ Get 4u-native Now</a>
+</p>
+
+<div style="background:#ffffff;border-radius:16px;padding:22px 24px;box-shadow:0 6px 20px rgba(15,23,42,0.07);margin:0 0 32px 0;">
+<p style="margin:0;font-size:16px;color:#4b5563;"><strong style="color:#0f172a;">Quick summary:</strong> 4u-native is a project that converts the original game code into fast native Android code. You supply your own legally obtained copy of Monster Hunter 4 Ultimate. This page walks you through finding the download, preparing your device, and getting the game running — in plain language, with no programming required.</p>
+</div>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">📦 What Is 4u-native?</h2>
+
+<p style="margin:0 0 16px 0;">4u-native is a recompilation project. That means the original game's instructions have been translated ahead of time into code that your Android device understands directly. The result is a smoother, more responsive experience than you would normally get from running a game inside an emulator, because the device is no longer translating everything on the fly.</p>
+
+<p style="margin:0 0 16px 0;">Because the game itself is still owned by its rightful creators, 4u-native does not include any game files. You provide your own copy — hence the phrase "bring your own copy of the game." Once you have both the application and your own game files, everything comes together.</p>
+
+<p style="margin:0 0 16px 0;">You do not need to understand what "recompiled" or "native code" means in order to use this. You only need to follow the steps below in order. Each one is written for someone who has never touched a command line and has no intention of starting today.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">✅ What You Need Before You Start</h2>
+
+<p style="margin:0 0 16px 0;">Take a moment to make sure you have the following ready. Doing this first saves time later.</p>
+
+<ul style="margin:0 0 16px 0;padding-left:22px;">
+<li style="margin-bottom:10px;">An Android phone or tablet with a recent version of Android installed.</li>
+<li style="margin-bottom:10px;">Your own copy of Monster Hunter 4 Ultimate, obtained legally.</li>
+<li style="margin-bottom:10px;">A Windows computer, which you will use to download the files and move them to your device.</li>
+<li style="margin-bottom:10px;">A USB cable that connects your computer to your phone or tablet.</li>
+<li style="margin-bottom:10px;">Enough free storage space on your device for the application and the game data.</li>
+<li style="margin-bottom:10px;">A comfortable amount of free time — the first setup always takes longer than the updates afterwards.</li>
+</ul>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">⬇️ How to Download 4u-native</h2>
+
+<p style="margin:0 0 16px 0;">Head to the official project page on GitHub. This is the only place you should be downloading from, so you always get the real, unmodified files.</p>
+
+<p style="margin:0 0 20px 0;">
+<a href="https://github.com/Leandruo/4u-native" style="display:inline-block;background:linear-gradient(135deg,#db2777 0%,#f59e0b 100%);color:#ffffff;text-decoration:none;font-weight:700;font-size:17px;padding:14px 30px;border-radius:12px;box-shadow:0 8px 20px rgba(219,39,119,0.25);">🔗 Visit this link to download the application</a>
+</p>
+
+<p style="margin:0 0 16px 0;">Visit this link to download the application. Once the page opens, take your time and read what is on screen. The project page is where the files, notes, and any important announcements live. If there is a section listing files, choose the most recent one that is clearly marked for Android.</p>
+
+<p style="margin:0 0 16px 0;">If a warning appears from your browser while downloading, that is normal for files distributed outside of an app store. The project is shared directly rather than through the Play Store, so your browser simply has not seen this file before.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">📥 Getting the Files onto Your Device</h2>
+
+<p style="margin:0 0 16px 0;">With your Windows computer, connect your Android device using the USB cable. A small notification usually appears on the phone asking how you would like to use the connection — choose the option that allows file transfer.</p>
+
+<p style="margin:0 0 16px 0;">On your computer, open File Explorer. Your device will appear in the list on the left as a removable drive. Open it, then open the folder named Download. Copy the files you downloaded from the project page into this folder.</p>
+
+<p style="margin:0 0 16px 0;">When the copy finishes, disconnect the cable. You are done with the computer for now.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">🚀 Starting the Game for the First Time</h2>
+
+<p style="margin:0 0 16px 0;">On your Android device, open your file manager and go to the Download folder. Tap the file you copied over to begin installing. Android will ask for permission to install from this source — this is the standard prompt for any application that did not come from the Play Store. Approve it once, finish the installation, and the 4u-native icon will appear in your app list.</p>
+
+<p style="margin:0 0 16px 0;">Open the app. On the very first launch, it will look for your own game files. Point it to the place where you stored your copy of the game. The application will handle the rest. Give it a moment while it prepares everything — the first run does the heaviest amount of work.</p>
+
+<p style="margin:0 0 16px 0;">After that, launching the game is just a single tap.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">🎯 Getting the Best Experience</h2>
+
+<ul style="margin:0 0 16px 0;padding-left:22px;">
+<li style="margin-bottom:10px;">Close background apps before playing, so more memory and processing power are free for the game.</li>
+<li style="margin-bottom:10px;">Keep your device plugged in or well charged during long sessions — fast native code still uses battery.</li>
+<li style="margin-bottom:10px;">If you have a phone with a high refresh display, you may notice the difference immediately.</li>
+<li style="margin-bottom:10px;">Take your time adjusting the on-screen control layout until it feels comfortable for your hands.</li>
+</ul>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">🛠️ Common Questions and Simple Fixes</h2>
+
+<p style="margin:0 0 16px 0;"><strong style="color:#0f172a;">The game does not open.</strong> Restart your device, then try again. If it still will not open, double-check that your own game files are in the place you pointed the app to, and that the copy finished completely.</p>
+
+<p style="margin:0 0 16px 0;"><strong style="color:#0f172a;">The controls feel unusual.</strong> That is expected at first. Spend a few minutes in the settings adjusting the touch layout and sensitivity. Most players find their preferred setup within the first session.</p>
+
+<p style="margin:0 0 16px 0;"><strong style="color:#0f172a;">The performance is uneven.</strong> Try closing other applications, lowering the in-game visual settings, and making sure your device is not hot or in power-saving mode. Heat is the most common reason for sudden slowdowns.</p>
+
+<p style="margin:0 0 16px 0;"><strong style="color:#0f172a;">I cannot find the download.</strong> Return to the project page using the link above and read through it carefully. The page is the single source of truth for the latest files and instructions.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">🔄 Keeping 4u-native Up to Date</h2>
+
+<p style="margin:0 0 16px 0;">Updates to a project like this bring smoother performance, better compatibility with more devices, and fixes for small problems that early users report. Check the project page occasionally, especially if you notice something not working quite right. Installing an updated version usually works the same way as the first install — download it, copy it over, and install it on top.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">⚖️ A Note on Your Own Copy</h2>
+
+<p style="margin:0 0 16px 0;">4u-native is a technical project that recompiles code. It does not distribute the game itself. You must supply your own copy, obtained legally. This keeps the project alive and respectful of the people who made the original game. Please do not ask for or share game files with others.</p>
+
+<h2 style="font-size:26px;margin:40px 0 14px 0;color:#0f766e;">💬 Getting Help</h2>
+
+<p style="margin:0 0 16px 0;">The project page is also where questions, feedback, and reports are handled. Before posting a question, read through what has already been written — most first-time issues have been answered somewhere already. When you do post, mention your device model, your Android version, and exactly what happened, so others can help you quickly.</p>
+
+<p style="margin:24px 0 0 0;">
+<a href="https://github.com/Leandruo/4u-native" style="display:inline-block;background:linear-gradient(135deg,#7c3aed 0%,#06b6d4 100%);color:#ffffff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 34px;border-radius:999px;box-shadow:0 10px 24px rgba(124,58,237,0.28);">⬇️ Visit this link to download the application</a>
+</p>
+
+</div>
 </body>
 </html>
